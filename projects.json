@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-08-03T01:49:02.750Z",
+  "generatedAt": "2026-09-01T00:33:16.267Z",
   "repoLanguages": {
-    "SQL": 43.6,
-    "HTML": 28.6,
-    "Python": 18.7,
-    "TypeScript": 7,
-    "JavaScript": 1.2,
-    "CSS": 0.9
+    "SQL": 52,
+    "HTML": 34,
+    "TypeScript": 8.3,
+    "Python": 3.1,
+    "JavaScript": 1.4,
+    "CSS": 1.1
   },
   "projects": [
     {
@@ -131,16 +131,68 @@
       ]
     },
     {
-      "dir": "Projetos/dio.me/Vivo - Python AI Backend Developer",
-      "readmePath": "Projetos/dio.me/Vivo - Python AI Backend Developer/README.md",
+      "dir": "Projetos/estudos-data-ia",
+      "readmePath": "Projetos/estudos-data-ia/README.md",
       "meta": {
-        "title": "Santander Bootcamp 2023 - Fullstack Java+Angular",
-        "description": "Sejam muito bem-vindos(as) ao Santander Bootcamp 2023! Comece agora mesmo sua jornada na trilha de Fullstack Java + Angular, acompanhando as aulas, realizando desafios práticos e concluindo todas as atividades.",
-        "imageUrl": "https://assets.dio.me/NF1ax9yHzwtyr8IpQ8z7qZg-CP4ddP0pf8TCoZTiF90/f:webp/h:120/q:80/L3RyYWNrcy9hZmViZTVlZC0yYjE4LTQzOGEtOTViMC0yYzk3MWU5YWVmZjkucG5n",
-        "progress": 69
+        "title": "estudos-data-ia",
+        "description": "",
+        "imageUrl": "",
+        "progress": null
       },
       "tags": [
-        "Python"
+        "HTML/CSS"
+      ]
+    },
+    {
+      "dir": "Projetos/estudos-data-ia/01_sql",
+      "readmePath": "Projetos/estudos-data-ia/01_sql/README.md",
+      "meta": {
+        "title": "01_sql",
+        "description": "",
+        "imageUrl": "",
+        "progress": null
+      },
+      "tags": [
+        "HTML/CSS"
+      ]
+    },
+    {
+      "dir": "Projetos/estudos-data-ia/02_power_bi",
+      "readmePath": "Projetos/estudos-data-ia/02_power_bi/README.md",
+      "meta": {
+        "title": "02_power_bi",
+        "description": "",
+        "imageUrl": "",
+        "progress": null
+      },
+      "tags": [
+        "HTML/CSS"
+      ]
+    },
+    {
+      "dir": "Projetos/estudos-data-ia/03_data_warehouse",
+      "readmePath": "Projetos/estudos-data-ia/03_data_warehouse/README.md",
+      "meta": {
+        "title": "03_data_warehouse",
+        "description": "",
+        "imageUrl": "",
+        "progress": null
+      },
+      "tags": [
+        "HTML/CSS"
+      ]
+    },
+    {
+      "dir": "Projetos/estudos-data-ia/04_python_etl",
+      "readmePath": "Projetos/estudos-data-ia/04_python_etl/README.md",
+      "meta": {
+        "title": "04_python_etl",
+        "description": "",
+        "imageUrl": "",
+        "progress": null
+      },
+      "tags": [
+        "HTML/CSS"
       ]
     },
     {
